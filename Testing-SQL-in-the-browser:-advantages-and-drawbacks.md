@@ -4,5 +4,5 @@
 * The system is easier to share openly and develop collaboratively; do not hesitate to contact the authors if you wish to use, fork or work with us on testSQL.
 
 ## Drawbacks
-* The SQL engine to run queries in the browser is sql.js, a JavaScript port of SQLite. If you need a different dialect of SQL - e.g. if learning the workings of a Microsoft, or Oracle, system is important for you - the SQLite may not be right for you.
-* There is no centralisation of your / your learners' progress and data (yet). So testSQL will eventually need a server-side database, though it will reamin lightweight as it will not require a separate trial database on the server for each learner.
+* The SQL engine to run queries in the browser is sql.js, a JavaScript port of SQLite. If you need a different dialect of SQL - e.g. if learning the workings of a Microsoft, or Oracle, system is important for you - the SQLite engine may not be right for you.
+* There is no centralisation of your / your learners' progress and data (yet). So testSQL will eventually need a server-side database, though it will remain lightweight as it will not require a separate trial database on the server for each learner.
