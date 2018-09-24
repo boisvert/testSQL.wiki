@@ -1,5 +1,3 @@
-# Ideas for future development
-
 Each of the ideas presented can be developed independently of the others.
 
 * an obvious potential improvement would be logging in and storing performance data. To maintain the current flexibility of the system, it might be a good idea to integrate as a component in a larger environment (e.g. moodle, or even wordpress). If users are identified, then it becomes possible to gamify the application, log and analyse its use (preferably in xAPI), apply learning analytics, etc.
